@@ -1,0 +1,2308 @@
+{
+ "AgeIIDE_Replay_502026777.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 68.0,
+  "num_players": 7,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 96,
+    "color_id": 71,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "number": 1,
+    "name": "Oni.Kingstone",
+    "civilization_id": 96,
+    "color_id": 67,
+    "diplomacy": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Oni.DauT",
+    "civilization_id": 96,
+    "color_id": 70,
+    "diplomacy": [
+     0,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "number": 3,
+    "name": "Oni.dogao",
+    "civilization_id": 96,
+    "color_id": 83,
+    "diplomacy": [
+     0,
+     2,
+     2,
+     1,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "number": 4,
+    "name": "Oni.TheViper",
+    "civilization_id": 96,
+    "color_id": 67,
+    "diplomacy": [
+     0,
+     2,
+     2,
+     2,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "number": 5,
+    "name": "Oni.Vinchester",
+    "civilization_id": 96,
+    "color_id": 87,
+    "diplomacy": [
+     0,
+     2,
+     2,
+     2,
+     2,
+     1,
+     2
+    ]
+   },
+   {
+    "number": 6,
+    "name": "Oni.TaToH",
+    "civilization_id": 96,
+    "color_id": 66,
+    "diplomacy": [
+     0,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 200,
+  "restore_time": 0,
+  "lobby_seed": 0,
+  "lobby_population": 0,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 5,
+  "de_guid": "e8f7c76d-78ab-2545-b958-1d10306c6c16",
+  "de_rated": false,
+  "de_lobby": "Oni",
+  "de_num_players": 8
+ },
+ "aoc-1.0.mgx": {
+  "ok": false,
+  "error": "RuntimeError: Version.AOC10 not supported"
+ },
+ "aoc-1.0c.mgx": {
+  "ok": false,
+  "error": "RuntimeError: Version.AOC10C not supported"
+ },
+ "aok-2.0a.mgl": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: Error -3 while decompressing data: invalid code lengths set"
+ },
+ "de-12.97-6byte-tile.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: de_string magic mismatch at pos 179: expected 60 0a, got '0060'"
+ },
+ "de-12.97-8byte-tile.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: de_string magic mismatch at pos 179: expected 60 0a, got '0060'"
+ },
+ "de-13.03.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: de_string magic mismatch at pos 179: expected 60 0a, got '0060'"
+ },
+ "de-13.06.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: de_string magic mismatch at pos 179: expected 60 0a, got '0060'"
+ },
+ "de-13.07.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: de_string magic mismatch at pos 179: expected 60 0a, got '0060'"
+ },
+ "de-13.08.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: de_string magic mismatch at pos 179: expected 60 0a, got '0060'"
+ },
+ "de-13.13.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: de_string magic mismatch at pos 179: expected 60 0a, got '0060'"
+ },
+ "de-13.15.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: de_string magic mismatch at pos 179: expected 60 0a, got '0060'"
+ },
+ "de-13.17.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: de_string magic mismatch at pos 179: expected 60 0a, got '0060'"
+ },
+ "de-13.20.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: de_string magic mismatch at pos 179: expected 60 0a, got '0060'"
+ },
+ "de-13.34.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 13.34,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 6,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "MbL40C",
+    "civilization_id": 19,
+    "color_id": 1,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Rise",
+    "civilization_id": 33,
+    "color_id": 4,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 9,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -1970180596,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "a9c9d09a-4d79-b449-ba5f-b39fb1d5cb62",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-20.06.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 20.06,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "_BAT_\u585e\u4e9a\u4eba",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "_TheHater_",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 9,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -2078754775,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "8530f056-fbe9-bb4a-930d-a8c422ec2dab",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-20.16.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 20.16,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "Craidon",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "DS_KaN",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 9,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -2009289693,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "4f9aff81-9e2a-2842-9fff-31a16e0ecce5",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-25.01.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 25.01,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "GL.TheViper",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "[Tempo] Hera",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 9,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": 47146870,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 2,
+  "de_guid": "0b036f00-40e8-6743-8840-7e0d49f49c69",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-25.02.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 25.02,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "NOT",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "El_Matador",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 87,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": 1171443518,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "f33819f5-eed0-e446-96dd-3712d292ee67",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-25.06.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 25.06,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "Survivalist",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Aliosha",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 9,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -54037109,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "b6d30814-d77d-a444-a580-dbba0ccafdca",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-25.22.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 25.22,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "IcedCoffee",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Shamrock_City",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 27,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": 938436245,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "1082778b-67b6-1447-9a66-7d92cc2cc9c0",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-26.16.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 26.16,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "Twigg",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "SalzZ_classicpro",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 9,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": 1619930536,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "8aea8bc3-7bfc-ee4f-85ec-37a56938b25e",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-26.18.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 26.18,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "SalzZ_Vinchester",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "GL.TaToH",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 140,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -1246239497,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "8e910985-926d-734b-bc04-ddc26be160e9",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-26.21.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 26.21,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "SalzZ_classicpro",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "FelixAldi",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": 239203031,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "388ae2b1-2488-884b-92d6-433d8134583e",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-37-int.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 37.0,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "BL4CKito",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "\u25bc\u30fb\u1d25\u30fb\u25bc",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -1395406249,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 2,
+  "de_guid": "98884ebd-d57f-ec46-b95e-5ff07d163db4",
+  "de_rated": false,
+  "de_lobby": "asdasd",
+  "de_num_players": 2
+ },
+ "de-37.0.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 37.0,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "DS_Sebastian",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "[aM] Hearttt",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -1198490147,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "74829e4e-db01-a84d-a0b7-08fc568146cf",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 2
+ },
+ "de-50.2.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 50.2,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "GL.Nili",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Andre_2i",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": 1204303050,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "ad187849-b9db-cd4e-8adb-f615c52ba109",
+  "de_rated": false,
+  "de_lobby": "PUP",
+  "de_num_players": 2
+ },
+ "de-50.3.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 50.3,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "LastBreath",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Ubetnir",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": 143940662,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 2,
+  "de_guid": "8978e63e-5326-7148-9260-e1f2fc373e10",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 2
+ },
+ "de-50.4.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 50.4,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "Mihai06",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "GL.JorDan_AoE",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -1577648825,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "97e2d907-d288-c949-ad99-e86617605e47",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 2
+ },
+ "de-50.6-scenario-with-triggers.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 50.6,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "[aoe2insights] Void",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Olaf Tryggvason",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -1,
+  "lobby_population": 125,
+  "lobby_game_type_id": 3,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "3f42a34c-2188-b447-a0a3-8f59465868e3",
+  "de_rated": false,
+  "de_lobby": "Spiel von Sweep",
+  "de_num_players": 2
+ },
+ "de-50.6-scenario.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 50.6,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "Timbrhoggvandi",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Magnus Olafsson",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -1,
+  "lobby_population": 200,
+  "lobby_game_type_id": 3,
+  "speed": 2.0,
+  "owner_id": 1,
+  "de_guid": "1a8c6b53-955f-e94c-9588-be1823298eec",
+  "de_rated": false,
+  "de_lobby": "Alcatraz Brainrot",
+  "de_num_players": 2
+ },
+ "de-61.5.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 61.5,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "number": 1,
+    "name": "Hearttt",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "number": 2,
+    "name": "GL.Hera",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -1550000171,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "770656df-0649-5c4c-9598-973e3f9e48db",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 2
+ },
+ "de-62.0.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 62.0,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "number": 1,
+    "name": "_LHD_xiaohai",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Mars_zZ",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -2083294466,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "1a3ff5ec-01ce-7947-8317-ed9bf05a383b",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 2
+ },
+ "de-63.0.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 63.0,
+  "num_players": 5,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "number": 1,
+    "name": "Original AI",
+    "civilization_id": 16,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     2,
+     4
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Excel",
+    "civilization_id": 15,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     4,
+     2
+    ]
+   },
+   {
+    "number": 3,
+    "name": "ButtonBash",
+    "civilization_id": 14,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     2,
+     4,
+     1,
+     4
+    ]
+   },
+   {
+    "number": 4,
+    "name": "Waffles",
+    "civilization_id": 3,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     2,
+     4,
+     1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 168,
+  "restore_time": 0,
+  "lobby_seed": 790783613,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 3,
+  "de_guid": "4ed558b4-6336-714d-a27a-53ff5057f09c",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 4
+ },
+ "de-64.3.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 64.3,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "number": 1,
+    "name": "LemonToaster",
+    "civilization_id": 7,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Beargwyn",
+    "civilization_id": 15,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": 1928658591,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 2,
+  "de_guid": "38652b00-a3ec-d34a-a808-ec30989ed1a6",
+  "de_rated": false,
+  "de_lobby": "[Rematch] TTL practice",
+  "de_num_players": 2
+ },
+ "de-66.3.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 66.3,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 0,
+    "diplomacy": [
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "number": 1,
+    "name": "TAG_Sora Kuma",
+    "civilization_id": 29,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "number": 2,
+    "name": "GL.Hera",
+    "civilization_id": 28,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": -947000120,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 2,
+  "de_guid": "ae48136a-6ed9-ff42-89a4-ea4b9fda4bbc",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "de-67.2.aoe2record": {
+  "ok": true,
+  "version": "DE",
+  "game_version": "VER 9.4",
+  "save_version": 67.2,
+  "num_players": 9,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 96,
+    "color_id": 71,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "number": 1,
+    "name": "OS+ | TeMo",
+    "civilization_id": 96,
+    "color_id": 83,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     2,
+     4,
+     2,
+     4,
+     2,
+     4
+    ]
+   },
+   {
+    "number": 2,
+    "name": "HaraKiri",
+    "civilization_id": 96,
+    "color_id": 87,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     4,
+     2,
+     4,
+     2,
+     4,
+     2
+    ]
+   },
+   {
+    "number": 3,
+    "name": "OS+ | shiXo.#",
+    "civilization_id": 96,
+    "color_id": 67,
+    "diplomacy": [
+     0,
+     2,
+     4,
+     1,
+     4,
+     2,
+     4,
+     2,
+     4
+    ]
+   },
+   {
+    "number": 4,
+    "name": "Vegetex",
+    "civilization_id": 96,
+    "color_id": 66,
+    "diplomacy": [
+     0,
+     4,
+     2,
+     4,
+     1,
+     4,
+     2,
+     4,
+     2
+    ]
+   },
+   {
+    "number": 5,
+    "name": "OS+ | VoNDutcH",
+    "civilization_id": 96,
+    "color_id": 66,
+    "diplomacy": [
+     0,
+     2,
+     4,
+     2,
+     4,
+     1,
+     4,
+     2,
+     4
+    ]
+   },
+   {
+    "number": 6,
+    "name": "[o.p.]Rage_Boy",
+    "civilization_id": 96,
+    "color_id": 71,
+    "diplomacy": [
+     0,
+     4,
+     2,
+     4,
+     2,
+     4,
+     1,
+     4,
+     2
+    ]
+   },
+   {
+    "number": 7,
+    "name": "OS+ | aKaTepBackWards",
+    "civilization_id": 96,
+    "color_id": 66,
+    "diplomacy": [
+     0,
+     2,
+     4,
+     2,
+     4,
+     2,
+     4,
+     1,
+     4
+    ]
+   },
+   {
+    "number": 8,
+    "name": "[o.p.]Oliver_Khan",
+    "civilization_id": 96,
+    "color_id": 76,
+    "diplomacy": [
+     0,
+     4,
+     2,
+     4,
+     2,
+     4,
+     2,
+     4,
+     1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 0,
+  "map_dimension": 220,
+  "restore_time": 0,
+  "lobby_seed": 0,
+  "lobby_population": 0,
+  "lobby_game_type_id": 0,
+  "speed": 1.69,
+  "owner_id": 1,
+  "de_guid": "d21dca9d-333b-bb48-a95b-802f9e90d2f1",
+  "de_rated": true,
+  "de_lobby": "",
+  "de_num_players": 8
+ },
+ "hd-4.6.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: hd_string magic mismatch at pos 162: expected 60 0a, got '001e'"
+ },
+ "hd-4.7.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: hd_string magic mismatch at pos 162: expected 60 0a, got '0000'"
+ },
+ "hd-4.8.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: hd_string magic mismatch at pos 173: expected 60 0a, got '0085'"
+ },
+ "hd-5.0.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: hd_string magic mismatch at pos 171: expected 60 0a, got '0a6b'"
+ },
+ "hd-5.1.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: hd_string magic mismatch at pos 171: expected 60 0a, got '0a56'"
+ },
+ "hd-5.1a.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: hd_string magic mismatch at pos 159: expected 60 0a, got '0a61'"
+ },
+ "hd-5.3.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: hd_string magic mismatch at pos 171: expected 60 0a, got '0a6f'"
+ },
+ "hd-5.5.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: hd_string magic mismatch at pos 171: expected 60 0a, got '0a45'"
+ },
+ "hd-5.6.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: hd_string magic mismatch at pos 159: expected 60 0a, got '0a6e'"
+ },
+ "hd-5.7.aoe2record": {
+  "ok": false,
+  "error": "RuntimeError: could not parse: hd_string magic mismatch at pos 236: expected 60 0a, got '0060'"
+ },
+ "hd-5.8.aoe2record": {
+  "ok": true,
+  "version": "HD",
+  "game_version": "VER 9.4",
+  "save_version": 12.5,
+  "num_players": 7,
+  "players": [
+   {
+    "number": 0,
+    "name": "Gaia",
+    "civilization_id": 0,
+    "color_id": 6,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "Thomas",
+    "civilization_id": 14,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     2,
+     4,
+     2,
+     4,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "population",
+    "civilization_id": 6,
+    "color_id": 1,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     4,
+     2,
+     4,
+     2,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 3,
+    "name": "Brainface",
+    "civilization_id": 7,
+    "color_id": 7,
+    "diplomacy": [
+     0,
+     2,
+     4,
+     1,
+     4,
+     2,
+     4,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 4,
+    "name": "Age4All",
+    "civilization_id": 8,
+    "color_id": 3,
+    "diplomacy": [
+     0,
+     4,
+     2,
+     4,
+     1,
+     4,
+     2,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 5,
+    "name": "KingYankee1",
+    "civilization_id": 9,
+    "color_id": 2,
+    "diplomacy": [
+     0,
+     2,
+     4,
+     2,
+     4,
+     1,
+     4,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 6,
+    "name": "barbarossa",
+    "civilization_id": 10,
+    "color_id": 4,
+    "diplomacy": [
+     0,
+     4,
+     2,
+     4,
+     2,
+     4,
+     1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 0,
+  "difficulty_id": 1,
+  "map_dimension": 200,
+  "restore_time": 0,
+  "lobby_seed": null,
+  "lobby_population": 300,
+  "lobby_game_type_id": 0,
+  "speed": 2.0,
+  "owner_id": 4,
+  "de_guid": null,
+  "de_rated": null,
+  "de_lobby": null,
+  "de_num_players": null
+ },
+ "size-255.mgz": {
+  "ok": true,
+  "version": "USERPATCH15",
+  "game_version": "VER 9.E",
+  "save_version": 11.76,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "GAIA",
+    "civilization_id": 0,
+    "color_id": 13,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "[YLY]a2023111",
+    "civilization_id": 17,
+    "color_id": 1,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "[YLY]Royal9999",
+    "civilization_id": 17,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 9,
+  "difficulty_id": 3,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": null,
+  "lobby_population": 225,
+  "lobby_game_type_id": 0,
+  "speed": 1.78,
+  "owner_id": 1,
+  "de_guid": null,
+  "de_rated": null,
+  "de_lobby": null,
+  "de_num_players": null
+ },
+ "small.mgz": {
+  "ok": true,
+  "version": "USERPATCH15",
+  "game_version": "VER 9.F",
+  "save_version": 11.76,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "GAIA",
+    "civilization_id": 0,
+    "color_id": 13,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "[Heresy]LaaaaaN",
+    "civilization_id": 26,
+    "color_id": 1,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "yinghua_",
+    "civilization_id": 14,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 44,
+  "difficulty_id": 3,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": null,
+  "lobby_population": 200,
+  "lobby_game_type_id": 0,
+  "speed": 1.78,
+  "owner_id": 1,
+  "de_guid": null,
+  "de_rated": null,
+  "de_lobby": null,
+  "de_num_players": null
+ },
+ "test.mgz": {
+  "ok": true,
+  "version": "USERPATCH15",
+  "game_version": "VER 9.F",
+  "save_version": 11.76,
+  "num_players": 3,
+  "players": [
+   {
+    "number": 0,
+    "name": "GAIA",
+    "civilization_id": 0,
+    "color_id": 13,
+    "diplomacy": [
+     1,
+     4,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 1,
+    "name": "Rammyy",
+    "civilization_id": 21,
+    "color_id": 3,
+    "diplomacy": [
+     0,
+     1,
+     4,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "number": 2,
+    "name": "[Magio]Ponguta_",
+    "civilization_id": 3,
+    "color_id": 0,
+    "diplomacy": [
+     0,
+     4,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "map_id": 9,
+  "difficulty_id": 3,
+  "map_dimension": 120,
+  "restore_time": 0,
+  "lobby_seed": null,
+  "lobby_population": 300,
+  "lobby_game_type_id": 0,
+  "speed": 1.78,
+  "owner_id": 2,
+  "de_guid": null,
+  "de_rated": null,
+  "de_lobby": null,
+  "de_num_players": null
+ },
+ "up-1.4.mgz": {
+  "ok": false,
+  "error": "RuntimeError: Version.USERPATCH14 not supported"
+ }
+}

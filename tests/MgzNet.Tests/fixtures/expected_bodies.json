@@ -1,0 +1,231 @@
+{
+ "small.mgz": {
+  "ok": true,
+  "ops": {
+   "SYNC": 69503,
+   "VIEWLOCK": 69503,
+   "ACTION": 4203,
+   "CHAT": 4
+  },
+  "actions": {
+   "QUEUE": 286,
+   "BUILD": 191,
+   "MOVE": 1745,
+   "STANCE": 466,
+   "GATHER_POINT": 402,
+   "ORDER": 568,
+   "ADD_WAYPOINT": 41,
+   "PATROL": 44,
+   "SPECIAL": 81,
+   "UNGARRISON": 89,
+   "BACK_TO_WORK": 37,
+   "RESEARCH": 54,
+   "WALL": 17,
+   "FORMATION": 145,
+   "DELETE": 8,
+   "BUY": 11,
+   "SELL": 8,
+   "MULTIQUEUE": 7,
+   "TOWN_BELL": 2,
+   "RESIGN": 1
+  }
+ },
+ "de-13.34.aoe2record": {
+  "ok": true,
+  "ops": {
+   "SYNC": 158648,
+   "VIEWLOCK": 158648,
+   "ACTION": 6901,
+   "CHAT": 7
+  },
+  "actions": {
+   "DE_QUEUE": 708,
+   "BUILD": 324,
+   "MOVE": 2803,
+   "ORDER": 840,
+   "STANCE": 341,
+   "GATHER_POINT": 418,
+   "PATROL": 393,
+   "STOP": 22,
+   "SPECIAL": 139,
+   "UNGARRISON": 74,
+   "WALL": 56,
+   "DELETE": 89,
+   "RESEARCH": 128,
+   "DE_AUTOSCOUT": 1,
+   "FORMATION": 477,
+   "GATE": 2,
+   "BACK_TO_WORK": 33,
+   "BUY": 20,
+   "SELL": 26,
+   "GAME": 6,
+   "RESIGN": 1
+  }
+ },
+ "de-26.21.aoe2record": {
+  "ok": true,
+  "ops": {
+   "SYNC": 90261,
+   "VIEWLOCK": 90261,
+   "ACTION": 2414,
+   "CHAT": 5,
+   "POSTGAME": 1
+  },
+  "actions": {
+   "GAME": 2,
+   "DE_QUEUE": 158,
+   "BUILD": 49,
+   "MOVE": 1276,
+   "ORDER": 351,
+   "GATHER_POINT": 259,
+   "SPECIAL": 34,
+   "UNGARRISON": 29,
+   "STANCE": 43,
+   "PATROL": 60,
+   "DE_AUTOSCOUT": 3,
+   "AI_ORDER": 80,
+   "RESEARCH": 11,
+   "BACK_TO_WORK": 1,
+   "FORMATION": 54,
+   "GUARD": 3,
+   "RESIGN": 1
+  }
+ },
+ "de-50.4.aoe2record": {
+  "ok": true,
+  "ops": {
+   "SYNC": 119672,
+   "VIEWLOCK": 119672,
+   "CHAT": 8,
+   "ACTION": 5317,
+   "POSTGAME": 1
+  },
+  "actions": {
+   "DE_TRANSFORM": 47,
+   "DE_QUEUE": 356,
+   "BUILD": 169,
+   "MOVE": 2306,
+   "ORDER": 796,
+   "STANCE": 642,
+   "GATHER_POINT": 449,
+   "FOLLOW": 41,
+   "SPECIAL": 136,
+   "UNGARRISON": 120,
+   "RESEARCH": 38,
+   "WALL": 34,
+   "DELETE": 51,
+   "BACK_TO_WORK": 32,
+   "PATROL": 40,
+   "FORMATION": 53,
+   "GATE": 1,
+   "GAME": 1,
+   "ATTACK_GROUND": 2,
+   "REPAIR": 2,
+   "RESIGN": 1
+  }
+ },
+ "de-67.2.aoe2record": {
+  "ok": true,
+  "ops": {
+   "SYNC": 57976,
+   "VIEWLOCK": 57976,
+   "CHAT": 41,
+   "ACTION": 14068,
+   "POSTGAME": 1
+  },
+  "actions": {
+   "GAME": 10,
+   "DE_TRANSFORM": 39,
+   "DE_QUEUE": 762,
+   "BUILD": 423,
+   "MOVE": 7704,
+   "PATROL": 149,
+   "STANCE": 521,
+   "ORDER": 1794,
+   "GATHER_POINT": 766,
+   "DE_ATTACK_MOVE": 95,
+   "DELETE": 53,
+   "SPECIAL": 333,
+   "UNGARRISON": 133,
+   "FLARE": 40,
+   "BACK_TO_WORK": 31,
+   "RESEARCH": 98,
+   "WALL": 82,
+   "FORMATION": 938,
+   "STOP": 63,
+   "DE_MULTI_GATHERPOINT": 4,
+   "BUY": 13,
+   "SELL": 10,
+   "REPAIR": 3,
+   "RESIGN": 4
+  }
+ },
+ "hd-5.8.aoe2record": {
+  "ok": true,
+  "ops": {
+   "SYNC": 31701,
+   "VIEWLOCK": 31701,
+   "ACTION": 5265
+  },
+  "actions": {
+   "DE_QUEUE": 1762,
+   "BUILD": 905,
+   "MOVE": 842,
+   "ORDER": 736,
+   "GATHER_POINT": 433,
+   "RESEARCH": 178,
+   "ADD_WAYPOINT": 136,
+   "SPECIAL": 57,
+   "STOP": 2,
+   "GAME": 125,
+   "FLARE": 8,
+   "DELETE": 9,
+   "BUY": 36,
+   "TOWN_BELL": 3,
+   "BACK_TO_WORK": 2,
+   "GUARD": 1,
+   "WALL": 8,
+   "SELL": 18,
+   "UNGARRISON": 1,
+   "GATE": 1,
+   "RESIGN": 2
+  }
+ },
+ "AgeIIDE_Replay_502026777.aoe2record": {
+  "ok": true,
+  "ops": {
+   "SYNC": 104707,
+   "VIEWLOCK": 104707,
+   "CHAT": 61,
+   "ACTION": 13556,
+   "POSTGAME": 1
+  },
+  "actions": {
+   "GAME": 9,
+   "MOVE": 5943,
+   "FLARE": 29,
+   "BUILD": 707,
+   "ORDER": 1680,
+   "GATHER_POINT": 810,
+   "DE_QUEUE": 1287,
+   "DE_MULTI_GATHERPOINT": 9,
+   "DE_TRANSFORM": 196,
+   "SPECIAL": 413,
+   "UNGARRISON": 236,
+   "RESEARCH": 232,
+   "DELETE": 171,
+   "WALL": 46,
+   "STOP": 64,
+   "PATROL": 240,
+   "BACK_TO_WORK": 91,
+   "STANCE": 571,
+   "FORMATION": 681,
+   "DE_ATTACK_MOVE": 27,
+   "BUY": 59,
+   "SELL": 48,
+   "DE_107_A": 3,
+   "DROP_RELIC": 1,
+   "RESIGN": 3
+  }
+ }
+}
