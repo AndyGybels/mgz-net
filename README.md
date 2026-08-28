@@ -68,6 +68,62 @@ foreach (var (op, payload) in BodyParser.Parse(stream))
 }
 ```
 
+When you only need some operation types, the filtered overload skips the rest
+at raw-byte speed (roughly 3-4x faster than a full parse) and stamps every
+event with the elapsed game time, which it keeps tracking even while syncs
+are skipped:
+
+```csharp
+foreach (BodyEvent e in BodyParser.Parse(stream, OperationTypes.Actions | OperationTypes.Chat))
+{
+    var action = (ActionOperation)e.Payload!;
+    Console.WriteLine($"[{TimeSpan.FromMilliseconds(e.TimeMs)}] {action.Type}");
+}
+```
+
+## Batch processing
+
+`RecProcessor` runs a double-buffered pipeline: fetch workers download (URLs)
+or accept bytes and unwrap zip archives, parse workers drain a bounded buffer
+while the next recordings are still being fetched. Enqueue jobs whenever they
+arrive; results stream out of `Completed` in completion order, tagged with
+your job Id, until the processor is disposed. A failed download or parse
+yields a result with `Error` set — it never stops the pipeline.
+
+```csharp
+using MgzNet.Processing;
+
+await using var processor = new RecProcessor(new RecProcessorOptions
+{
+    BodyFilter = OperationTypes.Actions, // optional: include timed action events
+});
+
+await processor.EnqueueAsync(RecJob.FromUrl("match-1", "https://example.com/rec.zip"));
+await processor.EnqueueAsync(RecJob.FromBytes("match-2", bytes)); // raw or zipped
+
+await foreach (RecResult r in processor.Completed)
+{
+    if (r.Success)
+        Console.WriteLine($"{r.Id}: {r.Header!.Version}, {r.Events?.Count} actions");
+    else
+        Console.WriteLine($"{r.Id} failed: {r.Error!.Message}");
+}
+```
+
+### Dependency injection
+
+`MgzNet.Extensions.DependencyInjection` registers the processor as a
+container-managed singleton. With an `IHttpClientFactory` registered, URL jobs
+use the factory's `"MgzNet"` named client (configure it for retries/timeouts as
+usual); the container disposes the processor on shutdown.
+
+```csharp
+builder.Services.AddHttpClient("MgzNet");
+builder.Services.AddMgzNet(options => options.BodyFilter = OperationTypes.Actions);
+
+// then inject RecProcessor anywhere
+```
+
 ## CLI
 
 ```bash

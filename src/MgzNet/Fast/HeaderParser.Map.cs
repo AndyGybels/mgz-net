@@ -57,39 +57,25 @@ public static partial class HeaderParser
         var allVisible = r.ReadI8();
         r.Skip(1);
 
+        // Tile formats: DE >= 62 '<bxxb6x' (stride 10), DE < 62 '<bxb6x' (stride 9),
+        // otherwise '<xbbx' (stride 4). Read via direct indexing — this loop runs
+        // tens of thousands of times per map.
+        var (terrainOff, elevationOff, stride) = version is GameVersion.DE
+            ? save >= 62.0 ? (0, 3, 10) : (0, 2, 9)
+            : (1, 2, 4);
         var tiles = new List<Tile>(tileNum);
+        var data = r.Data;
+        var pos = r.Pos;
+        if (pos + (long)tileNum * stride > r.Length)
+            throw new MgzParseException($"tile block of {tileNum} tiles past end of buffer", pos);
         for (var i = 0; i < tileNum; i++)
         {
-            int terrainId, elevation;
-            if (version is GameVersion.DE)
-            {
-                if (save >= 62.0)
-                {
-                    // '<bxxb6x'
-                    terrainId = r.ReadI8();
-                    r.Skip(2);
-                    elevation = r.ReadI8();
-                    r.Skip(6);
-                }
-                else
-                {
-                    // '<bxb6x'
-                    terrainId = r.ReadI8();
-                    r.Skip(1);
-                    elevation = r.ReadI8();
-                    r.Skip(6);
-                }
-            }
-            else
-            {
-                // '<xbbx'
-                r.Skip(1);
-                terrainId = r.ReadI8();
-                elevation = r.ReadI8();
-                r.Skip(1);
-            }
-            tiles.Add(new Tile(terrainId, elevation));
+            tiles.Add(new Tile(
+                unchecked((sbyte)data[pos + terrainOff]),
+                unchecked((sbyte)data[pos + elevationOff])));
+            pos += stride;
         }
+        r.Pos = pos;
 
         var numData = checked((int)r.ReadU32());
         r.Skip(4);

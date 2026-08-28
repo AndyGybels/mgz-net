@@ -6,7 +6,7 @@ namespace MgzNet;
 /// </summary>
 public sealed record ActionData
 {
-    public uint? Sequence { get; init; }
+    public uint? Sequence { get; internal set; }
     public int? PlayerId { get; init; }
 
     /// <summary>Tribute recipient (TRIBUTE player_id_to / DE_TRIBUTE target_player_id).</summary>

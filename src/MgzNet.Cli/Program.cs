@@ -185,7 +185,7 @@ public static class Program
             var (header, _) = HeaderParser.Decompress(f);
             if (section == "header")
             {
-                data = header.Data;
+                data = header.Data[..header.Length];
             }
             else
             {

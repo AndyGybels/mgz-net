@@ -1,12 +1,12 @@
 namespace MgzNet;
 
-public sealed record Position(float X, float Y);
+public readonly record struct Position(float X, float Y);
 
-public sealed record GameObject(int ClassId, int ObjectId, uint InstanceId, Position Position, int Index);
+public readonly record struct GameObject(int ClassId, int ObjectId, uint InstanceId, Position Position, int Index);
 
 public sealed record ModInfo(int Id, string VersionString);
 
-public sealed record Tile(int TerrainId, int Elevation);
+public readonly record struct Tile(int TerrainId, int Elevation);
 
 public sealed record MapInfo
 {

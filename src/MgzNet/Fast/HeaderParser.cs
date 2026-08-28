@@ -24,9 +24,12 @@ public static partial class HeaderParser
         try
         {
             using var deflate = new DeflateStream(new MemoryStream(compressed), CompressionMode.Decompress);
-            using var output = new MemoryStream();
+            // Headers inflate at roughly 7-9x; the capacity hint avoids most growth
+            // copies, and wrapping the stream's own buffer avoids the final ToArray.
+            using var output = new MemoryStream(checked(compressed.Length * 9));
             deflate.CopyTo(output);
-            return (new ByteReader(output.ToArray()), headerLen);
+            var buffer = output.TryGetBuffer(out var segment) ? segment.Array! : output.ToArray();
+            return (new ByteReader(buffer, checked((int)output.Length), 0), headerLen);
         }
         catch (InvalidDataException e)
         {

@@ -12,18 +12,31 @@ public sealed class ByteReader
     public int Pos { get; set; }
 
     public ByteReader(byte[] data, int pos = 0)
+        : this(data, data.Length, pos)
     {
+    }
+
+    /// <summary>
+    /// Wrap a buffer whose logical content is shorter than the array
+    /// (e.g. a MemoryStream's internal buffer). Bytes past
+    /// <paramref name="length"/> are never read.
+    /// </summary>
+    public ByteReader(byte[] data, int length, int pos)
+    {
+        if (length < 0 || length > data.Length)
+            throw new ArgumentOutOfRangeException(nameof(length));
         Data = data;
+        Length = length;
         Pos = pos;
     }
 
-    public int Length => Data.Length;
-    public int Remaining => Data.Length - Pos;
+    public int Length { get; }
+    public int Remaining => Length - Pos;
 
     private ReadOnlySpan<byte> Take(int n)
     {
-        if (n < 0 || Pos + n > Data.Length)
-            throw new MgzParseException($"read of {n} bytes past end of buffer (length {Data.Length})", Pos);
+        if (n < 0 || Pos + n > Length)
+            throw new MgzParseException($"read of {n} bytes past end of buffer (length {Length})", Pos);
         var span = Data.AsSpan(Pos, n);
         Pos += n;
         return span;
@@ -44,8 +57,8 @@ public sealed class ByteReader
     public void Skip(int n)
     {
         var target = Pos + n;
-        if (target < 0 || target > Data.Length)
-            throw new MgzParseException($"seek to {target} outside buffer (length {Data.Length})", Pos);
+        if (target < 0 || target > Length)
+            throw new MgzParseException($"seek to {target} outside buffer (length {Length})", Pos);
         Pos = target;
     }
 
@@ -57,9 +70,9 @@ public sealed class ByteReader
     public int Find(ReadOnlySpan<byte> pattern, int start = -1)
     {
         var from = start < 0 ? Pos : start;
-        if (from >= Data.Length)
+        if (from >= Length)
             return -1;
-        var idx = Data.AsSpan(from).IndexOf(pattern);
+        var idx = Data.AsSpan(from, Length - from).IndexOf(pattern);
         return idx < 0 ? -1 : from + idx;
     }
 }

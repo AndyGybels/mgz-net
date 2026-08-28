@@ -58,29 +58,36 @@ public static partial class HeaderParser
 
         // Skips thousands of bytes that are not easy to parse:
         // find 0B 00 ?? 00 00 00 02 00 00 (header.py:153).
+        // Vectorized: anchor on the 6-byte suffix at pattern offset 3, verify the prefix.
         var data = r.Data;
+        var len = r.Length;
         var objectStart = -1;
-        for (var i = r.Pos; i <= data.Length - 9; i++)
+        ReadOnlySpan<byte> suffix = [0x00, 0x00, 0x00, 0x02, 0x00, 0x00];
+        var searchFrom = r.Pos + 3;
+        while (searchFrom <= len - 6)
         {
-            if (data[i] == 0x0B && data[i + 1] == 0x00 &&
-                data[i + 3] == 0x00 && data[i + 4] == 0x00 && data[i + 5] == 0x00 &&
-                data[i + 6] == 0x02 && data[i + 7] == 0x00 && data[i + 8] == 0x00)
+            var rel = data.AsSpan(searchFrom, len - searchFrom).IndexOf(suffix);
+            if (rel < 0)
+                break;
+            var k = searchFrom + rel;
+            if (data[k - 3] == 0x0B && data[k - 2] == 0x00)
             {
-                objectStart = i;
+                objectStart = k - 3;
                 break;
             }
+            searchFrom = k + 1;
         }
         if (objectStart < 0)
             throw new MgzParseException("could not find object start", r.Pos);
         var start = objectStart + 9;
 
-        var (objects, end) = ObjectSearch.ObjectBlock(data, start, playerNumber, 0);
-        var (sleeping, end2) = ObjectSearch.ObjectBlock(data, end, playerNumber, 1);
-        var (doppel, end3) = ObjectSearch.ObjectBlock(data, end2, playerNumber, 2);
+        var (objects, end) = ObjectSearch.ObjectBlock(data, len, start, playerNumber, 0);
+        var (sleeping, end2) = ObjectSearch.ObjectBlock(data, len, end, playerNumber, 1);
+        var (doppel, end3) = ObjectSearch.ObjectBlock(data, len, end2, playerNumber, 2);
         end = end3;
-        if (end + 10 <= data.Length && data[end + 8] == 0x00 && data[end + 9] == 0x0B)
+        if (end + 10 <= len && data[end + 8] == 0x00 && data[end + 9] == 0x0B)
             end += 10;
-        if (end + 2 <= data.Length && data[end] == 0x00 && data[end + 1] == 0x0B)
+        if (end + 2 <= len && data[end] == 0x00 && data[end + 1] == 0x0B)
             end += 2;
         r.Pos = end;
 
@@ -127,19 +134,18 @@ public static partial class HeaderParser
     /// <summary>Find the PLAYER_END pattern (8xFF, wildcard, 16x00, 0x0B); returns match start or -1.</summary>
     private static int FindPlayerEnd(byte[] data, int start)
     {
-        for (var i = start; i <= data.Length - 26; i++)
+        // Vectorized: anchor on the leading 8xFF run, then verify the zeros and 0x0B.
+        ReadOnlySpan<byte> anchor = [0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF];
+        var i = start;
+        while (i <= data.Length - 26)
         {
+            var rel = data.AsSpan(i, data.Length - i).IndexOf(anchor);
+            if (rel < 0)
+                return -1;
+            i += rel;
+            if (i > data.Length - 26)
+                return -1;
             var ok = true;
-            for (var j = 0; j < 8; j++)
-            {
-                if (data[i + j] != 0xFF)
-                {
-                    ok = false;
-                    break;
-                }
-            }
-            if (!ok)
-                continue;
             for (var j = 9; j < 25; j++)
             {
                 if (data[i + j] != 0x00)
@@ -150,6 +156,7 @@ public static partial class HeaderParser
             }
             if (ok && data[i + 25] == 0x0B)
                 return i;
+            i++;
         }
         return -1;
     }

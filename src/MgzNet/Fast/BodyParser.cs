@@ -16,26 +16,142 @@ public static class BodyParser
     /// </summary>
     public static IEnumerable<(Operation Op, BodyOperation? Payload)> Parse(Stream input)
     {
-        using var buffer = new MemoryStream();
-        input.CopyTo(buffer);
-        var r = new ByteReader(buffer.ToArray());
+        foreach (var e in Parse(input, OperationTypes.All))
+            yield return (e.Op, e.Payload);
+    }
+
+    /// <summary>
+    /// Filtered body parse: only the operation types in <paramref name="include"/>
+    /// are materialized and yielded; everything else is skipped at raw-byte speed.
+    /// Every event carries the elapsed game time (sum of sync increments), which
+    /// is tracked even while syncs are filtered out.
+    /// </summary>
+    public static IEnumerable<BodyEvent> Parse(Stream input, OperationTypes include)
+    {
+        byte[] data;
+        if (input.CanSeek)
+        {
+            // Exact-size read: one allocation, no MemoryStream growth copies.
+            data = new byte[input.Length - input.Position];
+            input.ReadExactly(data);
+        }
+        else
+        {
+            using var buffer = new MemoryStream();
+            input.CopyTo(buffer);
+            data = buffer.ToArray();
+        }
+        var r = new ByteReader(data);
         Meta(r);
+        uint time = 0;
         while (true)
         {
-            (Operation, BodyOperation?) result;
+            BodyEvent? result;
             try
             {
                 if (r.Remaining < 4)
                     break;
-                result = ParseOperation(r);
+                result = NextEvent(r, include, ref time);
             }
             catch (MgzParseException)
             {
                 // Mirrors struct.error -> EOFError ending the Python loop.
                 break;
             }
-            yield return result;
+            if (result is { } e)
+                yield return e;
         }
+    }
+
+    /// <summary>
+    /// Consume one operation, returning an event when it passes the filter and
+    /// null when it was skipped. Advances <paramref name="time"/> for every sync.
+    /// </summary>
+    private static BodyEvent? NextEvent(ByteReader r, OperationTypes include, ref uint time)
+    {
+        var opId = r.ReadU32();
+        if (opId is < 1 or > 7) // Operation enum range; unknown ids take the SAVE path
+        {
+            var save = Save(r);
+            return include.HasFlag(OperationTypes.Saves)
+                ? new BodyEvent(Operation.Save, save, time)
+                : null;
+        }
+        switch ((Operation)opId)
+        {
+            case Operation.Action:
+                if (include.HasFlag(OperationTypes.Actions))
+                    return new BodyEvent(Operation.Action, Action(r), time);
+                SkipAction(r);
+                return null;
+            case Operation.Sync:
+                if (include.HasFlag(OperationTypes.Syncs))
+                {
+                    var sync = Sync(r);
+                    time += sync.Increment;
+                    return new BodyEvent(Operation.Sync, sync, time);
+                }
+                time += SkipSync(r);
+                return null;
+            case Operation.Viewlock:
+                if (include.HasFlag(OperationTypes.Viewlocks))
+                    return new BodyEvent(Operation.Viewlock, Viewlock(r), time);
+                r.Skip(12);
+                return null;
+            case Operation.Chat:
+                if (include.HasFlag(OperationTypes.Chat))
+                    return new BodyEvent(Operation.Chat, Chat(r), time);
+                SkipChat(r);
+                return null;
+            case Operation.Postgame:
+                if (include.HasFlag(OperationTypes.Postgame))
+                    return new BodyEvent(Operation.Postgame, Postgame(r), time);
+                r.Skip(r.Remaining); // postgame consumes the rest of the body
+                return null;
+            default:
+                throw new MgzParseException("unknown data received", r.Pos);
+        }
+    }
+
+    /// <summary>Consume a sync without materializing it; returns its time increment.</summary>
+    private static uint SkipSync(ByteReader r)
+    {
+        var increment = r.ReadU32();
+        var marker = r.ReadU32();
+        if (marker != 0)
+        {
+            r.Skip(-4);
+            return increment;
+        }
+        r.Skip(12);
+        var isDe = r.ReadU32();
+        if (isDe == 0)
+        {
+            r.Skip(8);
+            return increment;
+        }
+        r.Skip(-16);
+        r.Skip(4 * MaxPlayers * SyncLenPerPlayer + 4);
+        return increment;
+    }
+
+    /// <summary>Consume an action without parsing its payload.</summary>
+    private static void SkipAction(ByteReader r)
+    {
+        var length = checked((int)r.ReadU32());
+        int actionId = r.ReadU8();
+        r.Skip(length - 1);
+        r.Skip(4); // sequence
+        if (actionId == (int)ActionType.Postgame)
+            r.Skip(r.Remaining); // UP/HD postgame action consumes the rest
+    }
+
+    /// <summary>Consume a chat message without materializing it.</summary>
+    private static void SkipChat(ByteReader r)
+    {
+        r.Skip(4);
+        var length = checked((int)r.ReadU32());
+        r.Skip(length);
     }
 
     /// <summary>Handle log meta (mgz/fast/__init__.py:331-344).</summary>
@@ -61,23 +177,8 @@ public static class BodyParser
         }
     }
 
-    /// <summary>Handle a body operation (mgz/fast/__init__.py:347-367).</summary>
-    internal static (Operation Op, BodyOperation? Payload) ParseOperation(ByteReader r)
-    {
-        var opId = r.ReadU32();
-        if (!Enum.IsDefined((Operation)opId))
-            return (Operation.Save, Save(r));
-        var opType = (Operation)opId;
-        return opType switch
-        {
-            Operation.Action => (opType, Action(r)),
-            Operation.Sync => (opType, Sync(r)),
-            Operation.Viewlock => (opType, Viewlock(r)),
-            Operation.Chat => (opType, Chat(r)),
-            Operation.Postgame => (opType, Postgame(r)),
-            _ => throw new MgzParseException("unknown data received", r.Pos),
-        };
-    }
+    private static readonly IReadOnlyDictionary<uint, SyncPlayerStats> NoStats =
+        new Dictionary<uint, SyncPlayerStats>();
 
     /// <summary>Handle synchronizations (mgz/fast/__init__.py:14-69).</summary>
     internal static SyncOperation Sync(ByteReader r)
@@ -87,7 +188,7 @@ public static class BodyParser
         if (marker != 0)
         {
             r.Skip(-4);
-            return new SyncOperation(increment, null, null, new Dictionary<uint, SyncPlayerStats>());
+            return new SyncOperation(increment, null, null, NoStats);
         }
         // '<4xI4xI'
         r.Skip(4);
@@ -97,10 +198,10 @@ public static class BodyParser
         if (isDe == 0)
         {
             r.Skip(8);
-            return new SyncOperation(increment, checksum, null, new Dictionary<uint, SyncPlayerStats>());
+            return new SyncOperation(increment, checksum, null, NoStats);
         }
         r.Skip(-16);
-        var values = new uint[MaxPlayers * SyncLenPerPlayer];
+        Span<uint> values = stackalloc uint[MaxPlayers * SyncLenPerPlayer];
         long sum = 0;
         for (var i = 0; i < values.Length; i++)
         {
@@ -184,7 +285,8 @@ public static class BodyParser
                 return new ActionOperation(ActionType.Error, new ActionData());
             }
         }
-        return new ActionOperation(actionType, payload with { Sequence = sequence });
+        payload.Sequence = sequence;
+        return new ActionOperation(actionType, payload);
     }
 
     /// <summary>Handle DE postgame (mgz/fast/__init__.py:295-328). Big-endian over a reversed buffer.</summary>
