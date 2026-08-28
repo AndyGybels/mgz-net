@@ -19,4 +19,23 @@ public sealed record RecResult
     public Exception? Error { get; init; }
 
     public bool Success => Error is null;
+
+    /// <summary>
+    /// The player actions from <see cref="Events"/> in analysis-friendly shape
+    /// (game time, location, units, type ids). Empty unless the processor's
+    /// BodyFilter includes <see cref="OperationTypes.Actions"/>.
+    /// </summary>
+    public IEnumerable<AoeAction> Actions => Events?.ToActions() ?? [];
+
+    /// <summary>
+    /// Classify each player's opening strategy. Requires a successful parse
+    /// with a BodyFilter that includes <see cref="OperationTypes.Actions"/>.
+    /// </summary>
+    public IReadOnlyList<Analysis.PlayerOpening> AnalyzeOpenings()
+    {
+        if (Header is null || Events is null)
+            throw new InvalidOperationException(
+                "openings need a parsed header and action events (set RecProcessorOptions.BodyFilter to include Actions)");
+        return Analysis.OpeningAnalyzer.Analyze(Header, Actions);
+    }
 }

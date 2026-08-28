@@ -13,6 +13,13 @@ public enum Operation
 }
 
 /// <summary>Action types (mirrors mgz/fast/enums.py Action).</summary>
+/// <remarks>
+/// Members keep upstream mgz names. Where upstream marked an id unknown, the
+/// real game-internal command name (recovered from the game's command
+/// registration table) is documented on the member. Notably there is no
+/// unqueue command: cancelling production is a QUEUE/MULTI_QUEUE action with
+/// a negative amount.
+/// </remarks>
 public enum ActionType
 {
     Error = -1,
@@ -36,15 +43,21 @@ public enum ActionType
     GroupMultiWaypoints = 31,
     Chapter = 32,
     DeAttackMove = 33,
+    /// <summary>Game-internal name: ATTACK_MOVE_TARGET.</summary>
     HdUnknown34 = 34,
     DeRetreat = 35,
+    /// <summary>Game-internal name: UNIT_TYPE_AI_STATE (set stance for all units of a type).</summary>
     DeUnknown37 = 37,
     DeAutoscout = 38,
+    /// <summary>Game-internal name: STOP_ALL.</summary>
     DeUnknown39 = 39,
     DeUnknown40 = 40,
     DeTransform = 41,
+    /// <summary>Game-internal name: TRANSFORM_OBJECTS (multi-unit transform; Ratha melee/ranged toggle is one use).</summary>
     RathaAbility = 43,
+    /// <summary>Game-internal name: SEEK_SHELTER (garrison units into nearest buildings).</summary>
     De107A = 44,
+    /// <summary>Game-internal name: BUILDING_COMMAND_QUEUE (queued commands on buildings).</summary>
     DeMultiGatherpoint = 45,
     AiCommand = 53,
     DeUnknown80 = 80,
@@ -56,6 +69,7 @@ public enum ActionType
     Delete = 106,
     AttackGround = 107,
     Tribute = 108,
+    /// <summary>Game-internal name: TRADE_ATTRIBUTE.</summary>
     DeUnknown109 = 109,
     Repair = 110,
     Ungarrison = 111,
@@ -71,14 +85,23 @@ public enum ActionType
     TownBell = 127,
     BackToWork = 128,
     DeQueue = 129,
+    /// <summary>Game-internal name: SET_GATHER_STATE.</summary>
     DeUnknown130 = 130,
+    /// <summary>Game-internal name: DELETE_OBJECTS (mass delete).</summary>
     DeUnknown131 = 131,
+    /// <summary>Game-internal name: GO_BACK_TO_WORK2.</summary>
     DeUnknown134 = 134,
+    /// <summary>Game-internal name: CHANGE_PLAYER_NAME.</summary>
     DeUnknown135 = 135,
+    /// <summary>Game-internal name: SEND_AI_SIGNAL.</summary>
     DeUnknown136 = 136,
+    /// <summary>Game-internal name: AI_EFFECT_AMOUNT.</summary>
     DeUnknown137 = 137,
+    /// <summary>Game-internal name: AI_EFFECT_PERCENT.</summary>
     DeUnknown138 = 138,
+    /// <summary>Game-internal name: ALL_BACK_TO_WORK.</summary>
     De107B = 140,
+    /// <summary>Game-internal name: GIVE_ATTRIBUTES (multi-resource tribute).</summary>
     DeTribute = 196,
     Postgame = 255,
 }

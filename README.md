@@ -81,6 +81,26 @@ foreach (BodyEvent e in BodyParser.Parse(stream, OperationTypes.Actions | Operat
 }
 ```
 
+## Opening analysis
+
+`OpeningAnalyzer` classifies each player's opening strategy (Drush, M@A,
+Scout/Archer/Skirmisher/Tower rush, Fast Castle, Galley rush, Fish Boom, and
+chains like "Scouts into Archers" or "Drush FC") from intent signals: net unit
+queues (queue cancellations subtract), building foundations with map positions
+(forward towers), and research clicks. Results carry a confidence score;
+unclear games come back as "Unknown" rather than a guess.
+
+```csharp
+using MgzNet.Analysis;
+
+using var stream = File.OpenRead("match.aoe2record");
+var header = HeaderParser.Parse(stream);
+foreach (PlayerOpening p in OpeningAnalyzer.Analyze(header, BodyParser.ParseActions(stream)))
+    Console.WriteLine($"{p.PlayerName}: {p.Label} ({p.Confidence:P0}), feudal @ {p.FeudalClick}");
+
+// or via the processor: result.AnalyzeOpenings() when BodyFilter includes Actions
+```
+
 ## Batch processing
 
 `RecProcessor` runs a double-buffered pipeline: fetch workers download (URLs)

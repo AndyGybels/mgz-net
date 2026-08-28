@@ -26,6 +26,14 @@ public static class BodyParser
     /// Every event carries the elapsed game time (sum of sync increments), which
     /// is tracked even while syncs are filtered out.
     /// </summary>
+    /// <summary>
+    /// Parse only the player actions of a body, in analysis-friendly shape:
+    /// each action carries its game time, location, units, and type ids.
+    /// Equivalent to <c>Parse(input, OperationTypes.Actions).ToActions()</c>.
+    /// </summary>
+    public static IEnumerable<AoeAction> ParseActions(Stream input)
+        => Parse(input, OperationTypes.Actions).ToActions();
+
     public static IEnumerable<BodyEvent> Parse(Stream input, OperationTypes include)
     {
         byte[] data;
