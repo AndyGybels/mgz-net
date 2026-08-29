@@ -38,4 +38,18 @@ public sealed record RecResult
                 "openings need a parsed header and action events (set RecProcessorOptions.BodyFilter to include Actions)");
         return Analysis.OpeningAnalyzer.Analyze(Header, Actions);
     }
+
+    /// <summary>
+    /// Build derived match statistics (winners, research, sub-scores, economy
+    /// curves, exact UP/HD achievements when present). Requires a successful
+    /// parse; include <see cref="OperationTypes.Syncs"/> in the BodyFilter to
+    /// get economy curves.
+    /// </summary>
+    public Analysis.MatchSummary AnalyzeMatch()
+    {
+        if (Header is null || Events is null)
+            throw new InvalidOperationException(
+                "match summary needs a parsed header and body events (set RecProcessorOptions.BodyFilter)");
+        return Analysis.MatchSummaryAnalyzer.Analyze(Header, Events);
+    }
 }

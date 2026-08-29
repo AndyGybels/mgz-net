@@ -101,6 +101,35 @@ foreach (PlayerOpening p in OpeningAnalyzer.Analyze(header, BodyParser.ParseActi
 // or via the processor: result.AnalyzeOpenings() when BodyFilter includes Actions
 ```
 
+## Match statistics
+
+`MatchSummaryAnalyzer` derives per-player statistics from the command log:
+winners/resigns, research timeline, economy curves (from DE sync stats),
+tribute, actions per minute, and deterministic sub-scores (technology and
+society terms of the official score formula). Quantities that would require
+simulating the game — kills, survivors, map exploration — are absent by
+design, so sub-scores undershoot the in-game screen.
+
+For UserPatch/HD recordings of completed games, the recording carries the
+exact post-match statistics screen, which is parsed in full
+(`MatchSummary.Achievements`): per-player military/economy/technology/society
+categories, total score, victory and MVP flags.
+
+```csharp
+using var stream = File.OpenRead("match.mgz");
+var header = HeaderParser.Parse(stream);
+var summary = MatchSummaryAnalyzer.Analyze(header,
+    BodyParser.Parse(stream, OperationTypes.Actions | OperationTypes.Syncs));
+
+foreach (var p in summary.Players)
+    Console.WriteLine($"{p.PlayerName}: winner={p.Winner} techs={p.Research.Count} " +
+                      $"eAPM~{p.ActionsPerMinute:F0} stockpile={p.FinalStockpile}");
+if (summary.Achievements is { } exact) // UP/HD only
+    Console.WriteLine($"exact scores: {string.Join(", ", exact.Players.Select(p => $"{p.Name}={p.TotalScore}"))}");
+
+// or via the processor: result.AnalyzeMatch()
+```
+
 ## Batch processing
 
 `RecProcessor` runs a double-buffered pipeline: fetch workers download (URLs)
